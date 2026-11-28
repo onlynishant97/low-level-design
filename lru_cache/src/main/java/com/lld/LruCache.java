@@ -63,7 +63,7 @@ public class LruCache<K, V> {
     }
 
     private void removeFromLinkedList(Node<K, V> node) {
-        Node prev = node.prev;
+        Node<K, V> prev = node.prev;
         prev.next = node.next;
         node.next.prev = prev;
     }
